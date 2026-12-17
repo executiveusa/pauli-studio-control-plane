@@ -66,4 +66,4 @@ yeslogic-fontconfig-sys = "6.0"
 dirs = "7.0"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-walkdir = "2.1"
+walkdir = "3.1"
